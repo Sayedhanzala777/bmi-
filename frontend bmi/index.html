@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitTrack – Smart BMI & Calorie Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/4149/4149649.png">
+</head>
+<body>
+  <header>
+    <h1>💪 FitTrack</h1>
+    <p>Smart BMI & Calorie Analyzer – Track. Improve. Repeat.</p>
+  </header>
+
+  <main class="container">
+    <!-- BMI SECTION -->
+    <div class="card glass">
+      <h2>🏃‍♂️ BMI Calculator</h2>
+      <p class="small">Check your body mass index instantly</p>
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <button onclick="calculateBMI()">Calculate BMI</button>
+      <div id="bmi-output">
+        <p id="bmi-result"></p>
+        <div class="bmi-bar"><div id="bmi-progress"></div></div>
+        <p id="bmi-tip" class="tip"></p>
+      </div>
+    </div>
+
+    <!-- CALORIE SECTION -->
+    <div class="card glass">
+      <h2>🔥 Calorie Counter</h2>
+      <p class="small">Calculate your daily calorie needs</p>
+      <input type="number" id="age" placeholder="Age">
+      <div class="gender">
+        <label><input type="radio" name="gender" value="male" checked> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </div>
+      <input type="number" id="weight-cal" placeholder="Weight (kg)">
+      <input type="number" id="height-cal" placeholder="Height (cm)">
+      <select id="activity">
+        <option value="1.2">Sedentary (little exercise)</option>
+        <option value="1.375">Lightly active</option>
+        <option value="1.55">Moderately active</option>
+        <option value="1.725">Very active</option>
+        <option value="1.9">Super active</option>
+      </select>
+      <button onclick="calculateCalories()">Calculate Calories</button>
+      <div id="calorie-output">
+        <p id="calorie-result"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by <strong>Hanzala & Farhan</strong> | <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
